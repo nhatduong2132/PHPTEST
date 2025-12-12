@@ -1,0 +1,339 @@
+/* =========================================
+   DQN LUXURY DESIGN SYSTEM – PREMIUM UPGRADE
+   ========================================= */
+
+:root {
+    --bg-main: #f4f4f4;
+    --bg-card: #ffffff;
+    --primary: #b66a4a;
+    --primary-dark: #8f4e34;
+    --primary-soft: #f5e7e0;
+
+    --text-main: #2b2b2b;
+    --text-muted: #8a8a8a;
+
+    --border-light: #ececec;
+    --border-strong: #d9d9d9;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+
+    --shadow-soft: 0 12px 30px rgba(0,0,0,0.06);
+    --shadow-hover: 0 18px 45px rgba(0,0,0,0.08);
+}
+
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* BODY */
+body {
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: linear-gradient(180deg, #fafafa, var(--bg-main));
+    color: var(--text-main);
+    letter-spacing: 0.2px;
+}
+
+/* BOOTSTRAP CONTAINER TUNING */
+.container-xl {
+    background: var(--bg-card);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+    padding: 36px 42px 42px;
+}
+
+/* HEADER */
+h1 {
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--primary);
+    letter-spacing: 0.6px;
+}
+
+.text-muted {
+    font-size: 14px;
+    color: var(--text-muted) !important;
+}
+
+/* BUTTON */
+.btn {
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 18px;
+    transition: all .25s ease;
+}
+
+.btn-primary {
+    border: none;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    box-shadow: 0 8px 22px rgba(182,106,74,0.35);
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 34px rgba(182,106,74,0.45);
+}
+
+/* TABLE WRAPPER */
+.table-responsive {
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+}
+
+/* TABLE */
+.lux-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 14px;
+}
+
+/* TABLE HEAD */
+.lux-table thead th {
+    padding: 15px 14px;
+    background: linear-gradient(135deg, #c87b5a, var(--primary));
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12.5px;
+    letter-spacing: 0.6px;
+    border-bottom: 1px solid var(--border-strong);
+}
+
+/* TABLE BODY */
+.lux-table tbody td {
+    padding: 14px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: middle;
+}
+
+/* STRIPE EFFECT */
+.lux-table tbody tr:nth-child(even) td {
+    background: #fcfcfc;
+}
+
+/* HOVER */
+.lux-table tbody tr:hover td {
+    background: var(--primary-soft);
+    transition: background .2s ease;
+}
+
+/* MONO */
+.mono {
+    font-family: "JetBrains Mono", "Consolas", monospace;
+    font-size: 13px;
+    color: #6b3c2a;
+}
+
+/* ACTION ICONS */
+.lux-table a {
+    text-decoration: none;
+    font-size: 15px;
+    margin-right: 8px;
+    transition: transform .2s ease, opacity .2s ease;
+}
+
+.lux-table a:hover {
+    transform: scale(1.15);
+    opacity: 0.85;
+}
+
+/* ICON COLORS */
+.lux-table a.text-primary {
+    color: #3b7ddd !important;
+}
+
+.lux-table a.text-danger {
+    color: #d9534f !important;
+}
+
+/* EMPTY STATE (OPTIONAL) */
+.empty {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+/* ERROR */
+.error {
+    color: #c0392b;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* SMOOTH ANIMATION */
+* {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===============================
+   LUXURY FORM – ADD / EDIT
+   =============================== */
+
+.lux-form-card {
+    background: #ffffff;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+    padding: 36px 40px 42px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* INPUT */
+.lux-input {
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
+    padding: 10px 12px;
+    font-size: 14px;
+    transition: all .2s ease;
+}
+
+.lux-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.15rem rgba(182,106,74,0.15);
+}
+
+/* LABEL */
+.form-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+
+/* ALERT */
+.lux-alert {
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+/* BUTTONS */
+.lux-btn-save {
+    padding: 10px 26px;
+    font-weight: 500;
+    box-shadow: 0 10px 26px rgba(182,106,74,0.35);
+}
+
+.lux-btn-save:hover {
+    transform: translateY(-1px);
+}
+
+.lux-btn-back {
+    font-size: 14px;
+}
+
+/* ===============================
+   INDEX PAGE – ELITE LUXURY
+   =============================== */
+
+/* HEADER */
+.lux-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lux-header-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.lux-btn-add {
+    padding: 11px 26px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+/* TABLE CARD */
+.lux-table-card {
+    background: linear-gradient(180deg, #ffffff, #fafafa);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--border-light);
+    padding: 8px;
+}
+
+/* ACTION ICONS */
+.lux-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 15px;
+    transition: all .22s ease;
+}
+
+.lux-action.edit {
+    color: #3b7ddd;
+}
+
+.lux-action.delete {
+    color: #d9534f;
+}
+
+.lux-action:hover {
+    background: rgba(0,0,0,0.06);
+    transform: scale(1.15);
+}
+
+/* TABLE REFINEMENT */
+.lux-table thead th {
+    white-space: nowrap;
+}
+
+.lux-table tbody td {
+    font-size: 14px;
+}
+
+/* ===============================
+   LUXURY ADDRESS BAR
+   =============================== */
+
+.lux-address {
+    background: linear-gradient(
+        90deg,
+        #c98163,
+        var(--primary),
+        #b66a4a
+    );
+    color: #ffffff;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+
+    box-shadow:
+        0 6px 18px rgba(182,106,74,0.35);
+
+    display: inline-block;
+    min-width: 320px;
+    text-align: center;
+}
+
+
+/* EMPTY STATE */
+.empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.lux-address {
+    margin-top: 1rem;
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
